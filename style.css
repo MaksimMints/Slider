@@ -1,0 +1,229 @@
+body {
+    background-color: #131313;
+    width: 1440px;
+    margin: 0;
+}
+
+.section {
+    /*width: 100%;*/
+    padding: 107px 134px 123.72px 134.45px;
+    position: relative;
+    /*overflow: visible;*/
+    /*display: flex;*/
+}
+
+.locations ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    /*gap: 60.5px;*/
+    justify-content: space-between;
+    /*flex-grow: 1;*/
+}
+
+.locations {
+    display: flex;
+    width: 623px;
+    height: 24px;
+    font-size: 14px;
+    font-family: "Yeseva One", serif;
+    font-weight: 400;
+    font-style: normal;
+    /*color: #FFFFFF;
+    opacity: 0.3;*/
+    line-height: 1.386;
+    /*position: absolute;*/
+    /*right: 190.55px;*/
+    /*left: 626px;*/
+    padding-left: 492px;
+    /*max-width: calc(100% - 626px);*/
+    text-transform: uppercase;
+}
+
+.locations li {
+    position: relative; /* чтобы позиционировать линию */
+    padding: 4px 8px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.locations li {
+    color: #FFFFFF;
+    opacity: 0.3;
+}
+
+.locations li.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0; /* под текстом */
+    left: 0;
+    height: 2px; /* высота линии */
+    width: 100%; /* на всю ширину li */
+    background-color: #E3B873; /* цвет линии */
+    display: block;
+    /* Можно добавить transition для плавности появления линии */
+    transition: width 0.3s;
+}
+
+/* Стиль для активного (выделенного) пункта */
+.locations li.active {
+    color: #E3B873;
+    opacity: 1;
+}
+
+.project-info {
+    display: flex;
+    align-items: left;
+    padding-top: 45px;
+    flex-direction: column;
+    margin-bottom: 80px;
+    width: 442px;
+}
+
+.text-and-rectangle {
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 253px;
+    margin-bottom: 34px;
+}
+
+.text {
+    font-family: "Yeseva One", serif;
+    font-size: 27px;
+    font-weight: 400;
+    color: #E3B873;
+    text-transform: uppercase;
+    line-height: 1.386;
+    letter-spacing: -0.07em;
+    margin-right: 10px;
+}
+
+.rectangle {
+    position: absolute;
+    bottom: 18px;
+    right: 0;
+    width: 92px;
+    height: 1px;
+    background-color: #E3B873;
+    
+}
+
+.new-block {
+    width: 442px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* отступы между частями, при необходимости */
+  }
+  
+  /* Верхняя часть - текст, растянутый на всю ширину */
+  .top-text {
+    width: 100%;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 14px;
+    line-height: 1.91;
+    color: #FFFFFF;
+    margin-bottom: 42px;
+  }
+  
+  /* Нижняя часть - две колонки */
+  .bottom-sections {
+    display: flex;
+    gap: 34px; /* промежутки между колонками */
+  }
+  
+  /* Колонки */
+  .column {
+    display: flex;
+    flex-direction: column;
+    gap: 34px; /* между блоками внутри колонки */
+  }
+  
+  /* Блоки внутри колонок */
+  .item {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Заголовки */
+  .title {
+    font-family: "Yeseva One", serif;
+    font-size: 18px;
+    color: #E3B873;
+    line-height: 1.368;
+    margin-bottom: 9px;
+  }
+  
+  /* Меняющийся текст */
+  .city,
+  .time,
+  .area,
+  .cost {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 13px;
+    color: #FFFFFF;
+    line-height: 1.637;
+  }
+
+  .slider-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Распределение по горизонтали */
+    width: 203.68px;
+  }
+  
+  /* Кнопки-иконки (левая и правая) */
+  .prev,
+  .next {
+    width: 41.46px;
+    cursor: pointer;
+  }
+  .slider-button img {
+    width: 100%;
+    height: auto;
+  }
+
+
+.circles {
+    display: flex;
+    gap: 17.54px; /* расстояние между кругами */
+    flex: 1; /* занимает всю доступную ширину между кнопками */
+    justify-content: center;
+  }
+  
+  .circle {
+    width: 9.57px;
+    height: 9.57px;
+    background-color: #ffffff;
+    border-radius: 50%; /* делаем круг или овал */
+    opacity: 0.3;
+  }
+  
+  /* Выделенный круг (активный) */
+  .circle.active {
+    opacity: 1;
+  }
+
+  /* Контейнер с изображением */
+.slider-container {
+    width: 679px;
+    position: fixed;
+    top: 176px;
+    left: 626px;
+    z-index: 1000;
+}
+
+
+
+/* Само изображение */
+.image {
+    width: 100%; /* чтобы занимает всю ширину контейнера */
+    height: 482px; /* сохранить пропорции */
+    display: block;
+    background-size: cover;
+    background-position: center;
+}
+
+
